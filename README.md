@@ -76,3 +76,7 @@ pwsh scripts/install-octopus-gateway.ps1
 That installs the gateway (`octopus/gateway-values.yaml`), which registers the cluster's Argo CD as `argocd-wodemo` in the
 space. Then delete the API key in Octopus, create a release of `wodemo`, and set the repository variable `PIN_WRITER` to
 `octopus`. The values are adapted from the platform's working gateway and have not been exercised here.
+
+## Commit authorship
+
+Copyright law requires a human author, so commit authorship records the person who made the commit. Install the hooks with `pre-commit install`.
